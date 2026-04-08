@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dinova-Saina Group – Tischkultur für jeden Stil</title>
+<meta name="description" content="Exklusive Tischkultur aus Bone China, Porzellan und Opalglas. Dinova-Saina Group – Ihr Handelspartner in Düsseldorf.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Lato',sans-serif;background:#fff;color:#1a2e1e;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none;background:none}
+:root{
+  --g:      #2e6840;
+  --g-dark: #1e4a2c;
+  --g-mid:  #3d7f52;
+  --g-lt:   #e8f2ec;
+  --g-soft: #f2f8f4;
+  --w:      #ffffff;
+  --cream:  #fafdf8;
+  --txt:    #1a2e1e;
+  --txt-m:  #3d5445;
+  --txt-l:  #6b8272;
+  --bdr:    #d4e4da;
+  --bdr-l:  #e8f0eb;
+  --sh-s:   0 2px 12px rgba(46,104,64,.08);
+  --sh-m:   0 6px 30px rgba(46,104,64,.12);
+  --sh-l:   0 16px 48px rgba(46,104,64,.16);
+  --r:      6px;
+  --tr:     all .25s ease;
+}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--g-soft)}
+::-webkit-scrollbar-thumb{background:var(--g-mid);border-radius:3px}
+
+/* ANNOUNCEMENT */
+.ann{background:var(--g);color:#fff;text-align:center;padding:10px 1rem;font-size:12.5px;letter-spacing:.05em}
+.ann a{color:#b8e0c4;text-decoration:underline}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:500;background:#fff;border-bottom:1px solid var(--bdr);box-shadow:var(--sh-s)}
+.nav-in{max-width:1300px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:76px;gap:2rem}
+.nav-logo{display:flex;align-items:center;flex-shrink:0}
+.nav-logo img{height:50px;width:auto;object-fit:contain}
+.nav-logo-txt{font-family:'Playfair Display',serif;font-size:20px;color:var(--g);display:none}
+.nav-links{display:flex;list-style:none;gap:.25rem}
+.nav-links a{font-size:13px;letter-spacing:.03em;color:var(--txt-m);padding:7px 15px;border-radius:24px;transition:var(--tr)}
+.nav-links a:hover{background:var(--g-lt);color:var(--g)}
+.nav-acts{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
+.icon-btn{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--txt-m);transition:var(--tr);position:relative}
+.icon-btn:hover{background:var(--g-lt);color:var(--g)}
+.cbadge{position:absolute;top:4px;right:4px;background:var(--g);color:#fff;width:16px;height:16px;border-radius:50%;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ham{display:none;flex-direction:column;gap:5px;width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%;transition:var(--tr)}
+.ham:hover{background:var(--g-lt)}
+.ham span{width:20px;height:1.5px;background:var(--txt);display:block}
+
+/* MOBILE NAV */
+.mob-nav{position:fixed;inset:0;background:#fff;z-index:600;display:flex;flex-direction:column;padding:6rem 2rem 2rem;transform:translateX(-100%);transition:transform .4s ease}
+.mob-nav.open{transform:translateX(0)}
+.mob-close{position:absolute;top:1.25rem;right:1.25rem;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--txt-m);transition:var(--tr)}
+.mob-close:hover{background:var(--g-lt)}
+.mob-nav a{font-family:'Playfair Display',serif;font-size:28px;color:var(--txt);padding:.75rem 0;border-bottom:1px solid var(--bdr-l);transition:var(--tr)}
+.mob-nav a:hover{color:var(--g);padding-left:8px}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--g-soft) 0%,#e0ede5 50%,var(--g-lt) 100%);min-height:82vh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(46,104,64,.09) 0%,transparent 70%)}
+.hero-in{max-width:1300px;margin:0 auto;padding:5rem 2rem;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--g);color:#fff;padding:5px 14px;border-radius:20px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:1.5rem}
+.hero-tag::before{content:'●';font-size:7px}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(40px,5vw,68px);font-weight:500;line-height:1.1;color:var(--txt);margin-bottom:1.5rem}
+.hero-title em{color:var(--g);font-style:italic}
+.hero-sub{font-size:16px;font-weight:300;color:var(--txt-m);line-height:1.75;margin-bottom:2.5rem;max-width:420px}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:2.5rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--bdr)}
+.hstat-n{font-family:'Playfair Display',serif;font-size:28px;font-weight:500;color:var(--g)}
+.hstat-l{font-size:12px;color:var(--txt-l);margin-top:2px}
+.hero-vis{display:flex;align-items:center;justify-content:center}
+.hero-plate{width:380px;height:380px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-l),0 0 0 1px var(--bdr);position:relative}
+.hero-plate-in{width:300px;height:300px;border-radius:50%;background:var(--g-soft);display:flex;align-items:center;justify-content:center;border:1px solid var(--bdr)}
+.float-badge{position:absolute;background:#fff;border:1px solid var(--bdr);border-radius:10px;padding:10px 14px;box-shadow:var(--sh-m);font-size:12px;font-weight:700;color:var(--g);white-space:nowrap}
+.float-badge.t{top:24px;right:-16px}
+.float-badge.b{bottom:32px;left:-16px}
+.float-badge span{display:block;font-size:10px;font-weight:400;color:var(--txt-l);margin-top:2px}
+
+/* BTN */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;font-size:13px;font-weight:700;letter-spacing:.04em;border-radius:var(--r);transition:var(--tr);font-family:inherit;cursor:pointer;border:none}
+.btn-g{background:var(--g);color:#fff}
+.btn-g:hover{background:var(--g-dark);transform:translateY(-2px);box-shadow:0 6px 20px rgba(46,104,64,.3)}
+.btn-ol{background:transparent;border:1.5px solid var(--g);color:var(--g)}
+.btn-ol:hover{background:var(--g);color:#fff;transform:translateY(-2px)}
+
+/* SECTIONS */
+.sec{padding:88px 2rem}
+.sec-in{max-width:1300px;margin:0 auto}
+.sec-hd{text-align:center;margin-bottom:3.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--g);margin-bottom:1rem}
+.eyebrow::before,.eyebrow::after{content:'—';opacity:.45}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(30px,3.5vw,46px);font-weight:500;color:var(--txt);line-height:1.15;margin-bottom:1rem}
+.sec-sub{font-size:15px;color:var(--txt-l);max-width:520px;margin:0 auto;line-height:1.7;font-weight:300}
+
+/* CATEGORIES */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.cat-card{background:var(--g-soft);border:1px solid var(--bdr);border-radius:12px;padding:2.5rem 2rem;display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;transition:var(--tr);position:relative;overflow:hidden}
+.cat-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--g);transform:scaleX(0);transition:transform .3s ease}
+.cat-card:hover{border-color:var(--g);box-shadow:var(--sh-m);transform:translateY(-4px)}
+.cat-card:hover::after{transform:scaleX(1)}
+.cat-ico{width:72px;height:72px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;border:1px solid var(--bdr);box-shadow:var(--sh-s)}
+.cat-name{font-family:'Playfair Display',serif;font-size:22px;font-weight:500;color:var(--txt);margin-bottom:.5rem}
+.cat-desc{font-size:13px;color:var(--txt-l);line-height:1.5;margin-bottom:1.25rem}
+.cat-link{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--g);opacity:0;transform:translateY(4px);transition:var(--tr)}
+.cat-card:hover .cat-link{opacity:1;transform:translateY(0)}
+
+/* SHOP */
+.shop-ctrl{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem;gap:1rem;flex-wrap:wrap}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{padding:7px 18px;border-radius:24px;border:1.5px solid var(--bdr);font-size:13px;color:var(--txt-m);background:#fff;cursor:pointer;transition:var(--tr)}
+.pill:hover{border-color:var(--g);color:var(--g)}
+.pill.active{background:var(--g);border-color:var(--g);color:#fff;font-weight:700}
+.srt{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--txt-l)}
+.srt select{border:1.5px solid var(--bdr);background:#fff;color:var(--txt);padding:7px 32px 7px 12px;font-size:13px;border-radius:var(--r);font-family:inherit;cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%232e6840' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;outline:none}
+.srt select:focus{border-color:var(--g)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.pc{background:#fff;border:1px solid var(--bdr-l);border-radius:10px;overflow:hidden;transition:var(--tr)}
+.pc:hover{border-color:var(--bdr);box-shadow:var(--sh-m);transform:translateY(-4px)}
+.pc-img{aspect-ratio:4/5;background:var(--g-soft);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pc-bg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:transform .5s ease}
+.pc:hover .pc-bg{transform:scale(1.04)}
+.pc-ov{position:absolute;inset:0;background:rgba(46,104,64,.88);display:flex;align-items:flex-end;padding:1.25rem;opacity:0;transition:var(--tr)}
+.pc:hover .pc-ov{opacity:1}
+.pc-qadd{width:100%;padding:10px;background:#fff;color:var(--g);font-size:12px;font-weight:700;letter-spacing:.06em;border-radius:6px;transition:var(--tr)}
+.pc-qadd:hover{background:var(--g-lt)}
+.badge{position:absolute;top:10px;left:10px;padding:3px 10px;border-radius:4px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.b-new{background:var(--g);color:#fff}
+.b-sale{background:#c0392b;color:#fff}
+.b-exclusive{background:#fff;color:var(--g);border:1px solid var(--bdr)}
+.pc-body{padding:1.1rem}
+.pc-cat{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g-mid);margin-bottom:5px}
+.pc-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:500;color:var(--txt);margin-bottom:4px;line-height:1.3}
+.pc-desc{font-size:12px;color:var(--txt-l);line-height:1.5;margin-bottom:1rem}
+.pc-foot{display:flex;align-items:center;justify-content:space-between}
+.pc-price{font-family:'Playfair Display',serif;font-size:19px;font-weight:500;color:var(--txt)}
+.pc-old{font-size:12px;color:var(--txt-l);text-decoration:line-through;margin-right:5px;font-family:'Playfair Display',serif}
+.pc-add{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--bdr);color:var(--txt-m);display:flex;align-items:center;justify-content:center;font-size:19px;transition:var(--tr)}
+.pc-add:hover{background:var(--g);border-color:var(--g);color:#fff;transform:scale(1.1)}
+
+/* USP STRIP */
+.usp{background:var(--g);padding:3rem 2rem}
+.usp-in{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.usp-item{display:flex;align-items:flex-start;gap:1rem}
+.usp-ico{width:44px;height:44px;background:rgba(255,255,255,.15);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.usp-t{font-size:14px;font-weight:700;color:#fff;margin-bottom:3px}
+.usp-s{font-size:12px;color:rgba(255,255,255,.7);line-height:1.5}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-frame{background:#fff;border:1px solid var(--bdr);border-radius:16px;aspect-ratio:4/5;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-m);position:relative}
+.about-wrap{position:relative}
+.about-badge{position:absolute;bottom:-16px;right:-16px;background:var(--g);color:#fff;border-radius:14px;padding:1.25rem 1.5rem;text-align:center;box-shadow:var(--sh-m)}
+.about-badge-n{font-family:'Playfair Display',serif;font-size:36px;font-weight:500;display:block;line-height:1}
+.about-badge-l{font-size:11px;opacity:.85;margin-top:4px}
+.about-body{font-size:15px;font-weight:300;color:var(--txt-m);line-height:1.85;margin-bottom:1.5rem}
+.chk-list{display:flex;flex-direction:column;gap:.9rem;margin:1.75rem 0}
+.chk-item{display:flex;align-items:flex-start;gap:12px}
+.chk-ico{width:26px;height:26px;background:var(--g-lt);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.chk-txt{font-size:14px;color:var(--txt-m);line-height:1.5}
+
+/* TESTI */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.testi{background:var(--g-soft);border:1px solid var(--bdr);border-radius:12px;padding:2rem}
+.testi-stars{color:var(--g);font-size:14px;letter-spacing:2px;margin-bottom:1rem}
+.testi-txt{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--txt);line-height:1.7;margin-bottom:1.5rem}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-av{width:42px;height:42px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:16px;flex-shrink:0}
+.testi-name{font-size:13px;font-weight:700;color:var(--txt)}
+.testi-role{font-size:11px;color:var(--txt-l);margin-top:2px}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;align-items:start}
+.contact-title{font-family:'Playfair Display',serif;font-size:36px;font-weight:500;color:var(--txt);line-height:1.2;margin-bottom:1rem}
+.contact-txt{font-size:14px;color:var(--txt-m);line-height:1.8;margin-bottom:2rem}
+.contact-dtl-list{display:flex;flex-direction:column;gap:1rem}
+.contact-dtl{display:flex;gap:12px;align-items:flex-start;background:#fff;padding:14px 16px;border-radius:10px;border:1px solid var(--bdr)}
+.cdtl-ico{width:36px;height:36px;background:var(--g-lt);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.cdtl-lbl{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin-bottom:2px}
+.cdtl-val{font-size:13px;color:var(--txt)}
+.cform{background:#fff;border:1px solid var(--bdr);border-radius:16px;padding:2.5rem;box-shadow:var(--sh-s)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.fg{display:flex;flex-direction:column;gap:5px}
+.fg label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--txt-m)}
+.fg input,.fg select,.fg textarea{border:1.5px solid var(--bdr);background:var(--g-soft);color:var(--txt);padding:12px 14px;font-size:14px;font-family:inherit;border-radius:8px;outline:none;transition:var(--tr);appearance:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--g);background:#fff}
+.fg textarea{resize:vertical;min-height:110px}
+
+/* FOOTER */
+.footer{background:var(--g-dark)}
+.footer-top{max-width:1300px;margin:0 auto;padding:4rem 2rem 3rem;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-logo img{height:42px;width:auto;filter:brightness(0) invert(1);opacity:.88;margin-bottom:1rem}
+.footer-logo-txt{font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:1rem}
+.footer-desc{font-size:13px;color:rgba(255,255,255,.55);line-height:1.7;font-weight:300}
+.footer-col-t{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:1.25rem}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+.footer-links a{font-size:13px;color:rgba(255,255,255,.65);transition:var(--tr);font-weight:300}
+.footer-links a:hover{color:#fff}
+.footer-bot{max-width:1300px;margin:0 auto;padding:1.5rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.35)}
+.footer-leg{display:flex;gap:1.5rem}
+.footer-leg a{font-size:12px;color:rgba(255,255,255,.35);transition:var(--tr)}
+.footer-leg a:hover{color:rgba(255,255,255,.8)}
+
+/* CART DRAWER */
+.cart-ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:900;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(3px)}
+.cart-ov.open{opacity:1;pointer-events:all}
+.cart-dr{position:fixed;right:0;top:0;bottom:0;width:420px;background:#fff;border-left:1px solid var(--bdr);z-index:1000;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);box-shadow:-8px 0 40px rgba(0,0,0,.15)}
+.cart-dr.open{transform:translateX(0)}
+.cart-hd{padding:1.25rem 1.5rem;border-bottom:1px solid var(--bdr);display:flex;align-items:center;justify-content:space-between;background:var(--g-soft)}
+.cart-ttl{font-family:'Playfair Display',serif;font-size:22px;color:var(--txt)}
+.cart-cls{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--txt-m);transition:var(--tr)}
+.cart-cls:hover{background:var(--bdr)}
+.cart-bdy{flex:1;overflow-y:auto;padding:1.25rem 1.5rem}
+.cart-empty{text-align:center;padding:4rem 2rem;color:var(--txt-l)}
+.cart-empty-ico{font-size:48px;margin-bottom:1rem;opacity:.3}
+.cart-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--bdr-l)}
+.ci-img{width:72px;height:90px;background:var(--g-soft);border:1px solid var(--bdr);border-radius:8px;flex-shrink:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ci-cat{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:3px}
+.ci-name{font-family:'Playfair Display',serif;font-size:15px;color:var(--txt);margin-bottom:8px}
+.ci-ctrls{display:flex;align-items:center;gap:8px}
+.qty-btn{width:26px;height:26px;border-radius:4px;border:1px solid var(--bdr);color:var(--txt-m);display:flex;align-items:center;justify-content:center;font-size:14px;transition:var(--tr)}
+.qty-btn:hover{background:var(--g);color:#fff;border-color:var(--g)}
+.qty-v{font-size:13px;font-weight:700;color:var(--txt);min-width:20px;text-align:center}
+.ci-price{font-family:'Playfair Display',serif;font-size:17px;color:var(--txt);white-space:nowrap}
+.ci-rm{color:var(--bdr);font-size:17px;padding:4px;transition:var(--tr)}
+.ci-rm:hover{color:#c0392b}
+.cart-ft{padding:1.25rem 1.5rem;border-top:1px solid var(--bdr);background:var(--g-soft)}
+.cart-tot-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.cart-tot-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--txt-m)}
+.cart-tot-val{font-family:'Playfair Display',serif;font-size:26px;color:var(--txt)}
+.cart-note{font-size:11px;color:var(--txt-l);text-align:center;margin-top:10px}
+
+/* SEARCH */
+.srch-ov{position:fixed;inset:0;background:rgba(255,255,255,.97);z-index:800;display:flex;align-items:center;justify-content:center;padding:2rem;opacity:0;pointer-events:none;transition:opacity .25s}
+.srch-ov.open{opacity:1;pointer-events:all}
+.srch-box{width:100%;max-width:580px}
+.srch-lbl{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--g);display:block;margin-bottom:1rem}
+.srch-inp{width:100%;background:transparent;border:none;border-bottom:2px solid var(--bdr);color:var(--txt);font-family:'Playfair Display',serif;font-size:40px;font-weight:400;padding:.5rem 0;outline:none;transition:border-color .3s}
+.srch-inp:focus{border-bottom-color:var(--g)}
+.srch-inp::placeholder{color:var(--bdr)}
+.srch-cls{position:absolute;top:1.5rem;right:1.5rem;font-size:24px;color:var(--txt-l);transition:var(--tr)}
+.srch-cls:hover{color:var(--txt)}
+
+/* TOAST */
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(10px);background:var(--g);color:#fff;padding:12px 22px;border-radius:8px;font-size:13px;font-weight:700;z-index:2000;opacity:0;pointer-events:none;transition:all .3s ease;box-shadow:var(--sh-m);white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){.pgrid{grid-template-columns:repeat(3,1fr)}.footer-top{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr}.hero-vis{display:none}.about-grid{grid-template-columns:1fr}.cat-grid{grid-template-columns:1fr}.usp-in{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}.testi-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.nav-links{display:none}.icon-btn:not(.cart-btn-keep){display:none}.ham{display:flex}.pgrid{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr}.cart-dr{width:100%}.sec{padding:56px 1.25rem}}
+@media(max-width:480px){.pgrid{grid-template-columns:1fr}.usp-in{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-tag{animation:fadeUp .5s ease .1s both}
+.hero-title{animation:fadeUp .5s ease .22s both}
+.hero-sub{animation:fadeUp .5s ease .34s both}
+.hero-ctas{animation:fadeUp .5s ease .46s both}
+.hero-stats{animation:fadeUp .5s ease .56s both}
+.hero-vis{animation:fadeUp .6s ease .3s both}
+</style>
+</head>
+<body>
+
+<div class="ann">
+  🚚 Kostenfreie Lieferung ab 200 € · B2B-Sonderkonditionen verfügbar ·
+  <a href="tel:+4921123971260">+(49) 211 23 97 12 60</a>
+</div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="#" class="nav-logo">
+      <img
+        src="logo.png"
+        alt="Dinova-Saina Group"
+        onerror="this.style.display='none';document.querySelector('.nav-logo-txt').style.display='block'"
+      >
+      <span class="nav-logo-txt">Dinova-Saina</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sortiment">Sortiment</a></li>
+      <li><a href="#kategorien">Kategorien</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-acts">
+      <button class="icon-btn" onclick="toggleSearch()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn cart-btn-keep" onclick="toggleCart()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cbadge" id="cart-count">0</span>
+      </button>
+      <button class="ham" onclick="toggleMob()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mob-nav">
+  <button class="mob-close" onclick="toggleMob()">✕</button>
+  <a href="#sortiment" onclick="toggleMob()">Sortiment</a>
+  <a href="#kategorien" onclick="toggleMob()">Kategorien</a>
+  <a href="#ueber-uns" onclick="toggleMob()">Über uns</a>
+  <a href="#kontakt" onclick="toggleMob()">Kontakt</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-in">
+    <div>
+      <div class="hero-tag">Seit 2015 · Düsseldorf</div>
+      <h1 class="hero-title">Tischkultur<br>für <em>jeden Stil</em></h1>
+      <p class="hero-sub">Exklusive Tafelwaren aus Bone China, Porzellan und Opalglas – klassisch europäisch mit orientalischer Ornamentik. Für Privat und Gastronomie.</p>
+      <div class="hero-ctas">
+        <a href="#sortiment" class="btn btn-g">Sortiment entdecken <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#kontakt" class="btn btn-ol">B2B-Anfrage stellen</a>
+      </div>
+      <div class="hero-stats">
+        <div><p class="hstat-n">2.500+</p><p class="hstat-l">Mitarbeiter weltweit</p></div>
+        <div><p class="hstat-n">30+</p><p class="hstat-l">Jahre Erfahrung</p></div>
+        <div><p class="hstat-n">3</p><p class="hstat-l">Produktlinien</p></div>
+      </div>
+    </div>
+    <div class="hero-vis">
+      <div class="hero-plate">
+        <div class="hero-plate-in">
+          <!-- Logo als Mittelpunkt des Hero-Tellers -->
+          <img
+            src="logo.png"
+            alt="Dinova-Saina"
+            style="max-width:160px;opacity:.55"
+            onerror="this.style.display='none'"
+          >
+        </div>
+        <div class="float-badge t">★ Exklusive Qualität<span>Bone China · Porzellan · Opalglas</span></div>
+        <div class="float-badge b">🚚 Kostenfreier Versand<span>ab 200 € Bestellwert</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="sec" id="kategorien" style="background:var(--cream)">
+  <div class="sec-in">
+    <div class="sec-hd">
+      <p class="eyebrow">Produktkategorien</p>
+      <h2 class="sec-title">Entdecken Sie unsere Produktvielfalt</h2>
+      <p class="sec-sub">Von exklusivem Bone China bis zu praktischem Opalglas – für jeden Anspruch das Richtige.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card" onclick="filterProducts('bone-china',null,true)">
+        <div class="cat-ico">
+          <svg viewBox="0 0 48 48" width="34" fill="none"><ellipse cx="24" cy="38" rx="16" ry="3.5" stroke="#2e6840" stroke-width="1.5"/><path d="M8 38 C8 38 11 20 24 20 C37 20 40 38 40 38" stroke="#2e6840" stroke-width="1.5" fill="none"/><ellipse cx="24" cy="20" rx="16" ry="3" stroke="#2e6840" stroke-width="1.5"/><circle cx="24" cy="14" r="7" stroke="#2e6840" stroke-width="1.5" fill="none"/><circle cx="24" cy="14" r="3" fill="#2e6840" opacity=".35"/></svg>
+        </div>
+        <h3 class="cat-name">Bone China</h3>
+        <p class="cat-desc">Porzellan in höchster Vollendung. Außergewöhnliche Formen und exklusive Dekore.</p>
+        <span class="cat-link">Jetzt entdecken →</span>
+      </div>
+      <div class="cat-card" onclick="filterProducts('porzellan',null,true)">
+        <div class="cat-ico">
+          <svg viewBox="0 0 48 48" width="34" fill="none"><rect x="12" y="10" width="24" height="30" rx="3" stroke="#2e6840" stroke-width="1.5" fill="none"/><path d="M36 22 C44 22 46 14 42 10" stroke="#2e6840" stroke-width="1.5" fill="none"/><line x1="17" y1="18" x2="31" y2="18" stroke="#2e6840" stroke-width="1" opacity=".5"/><line x1="17" y1="25" x2="31" y2="25" stroke="#2e6840" stroke-width="1" opacity=".4"/><line x1="17" y1="32" x2="27" y2="32" stroke="#2e6840" stroke-width="1" opacity=".3"/></svg>
+        </div>
+        <h3 class="cat-name">Porzellan</h3>
+        <p class="cat-desc">Vielfältige Service für jeden Einrichtungsstil – von frisch bis klassisch.</p>
+        <span class="cat-link">Jetzt entdecken →</span>
+      </div>
+      <div class="cat-card" onclick="filterProducts('opalglas',null,true)">
+        <div class="cat-ico">
+          <svg viewBox="0 0 48 48" width="34" fill="none"><path d="M14 10 L12 38 Q12 42 16 42 L32 42 Q36 42 36 38 L34 10 Z" stroke="#2e6840" stroke-width="1.5" fill="none"/><line x1="14" y1="10" x2="34" y2="10" stroke="#2e6840" stroke-width="1.5"/><path d="M16 22 Q24 26 32 22" stroke="#2e6840" stroke-width=".8" opacity=".4" fill="none"/><path d="M15 32 Q24 36 33 32" stroke="#2e6840" stroke-width=".8" opacity=".3" fill="none"/></svg>
+        </div>
+        <h3 class="cat-name">Opalglas</h3>
+        <p class="cat-desc">Robust, hygienisch und attraktiv. Ideal für Gastronomie und den Alltag.</p>
+        <span class="cat-link">Jetzt entdecken →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="sec" id="sortiment">
+  <div class="sec-in">
+    <div class="sec-hd">
+      <p class="eyebrow">Unser Sortiment</p>
+      <h2 class="sec-title">Elegante Wohnkultur</h2>
+      <p class="sec-sub">Alle Produkte auf einen Blick – filtern Sie nach Ihrer Kategorie.</p>
+    </div>
+    <div class="shop-ctrl">
+      <div class="pills">
+        <button class="pill active" onclick="filterProducts('alle',this)">Alle</button>
+        <button class="pill" onclick="filterProducts('bone-china',this)">Bone China</button>
+        <button class="pill" onclick="filterProducts('porzellan',this)">Porzellan</button>
+        <button class="pill" onclick="filterProducts('opalglas',this)">Opalglas</button>
+      </div>
+      <div class="srt">
+        <span>Sortieren:</span>
+        <select onchange="sortProds(this.value)">
+          <option value="">Empfehlung</option>
+          <option value="price-asc">Preis ↑</option>
+          <option value="price-desc">Preis ↓</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- USP -->
+<div class="usp">
+  <div class="usp-in">
+    <div class="usp-item"><div class="usp-ico">🚚</div><div><p class="usp-t">Kostenfreie Lieferung</p><p class="usp-s">Ab 200 € innerhalb Deutschlands</p></div></div>
+    <div class="usp-item"><div class="usp-ico">✦</div><div><p class="usp-t">Geprüfte Qualität</p><p class="usp-s">Europäische Standards, höchste Handwerkskunst</p></div></div>
+    <div class="usp-item"><div class="usp-ico">↩</div><div><p class="usp-t">30 Tage Rückgabe</p><p class="usp-s">Unkompliziert und ohne Aufwand</p></div></div>
+    <div class="usp-item"><div class="usp-ico">🤝</div><div><p class="usp-t">B2B-Partnerpreise</p><p class="usp-s">Attraktive Konditionen für Großabnehmer</p></div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec" id="ueber-uns" style="background:var(--cream)">
+  <div class="sec-in">
+    <div class="about-grid">
+      <div class="about-wrap">
+        <div class="about-frame">
+          <img
+            src="logo.png"
+            alt="Dinova-Saina"
+            style="max-width:200px;opacity:.2"
+            onerror="this.style.display='none'"
+          >
+          <svg viewBox="0 0 240 280" width="180" fill="none" style="position:absolute;opacity:.25">
+            <ellipse cx="120" cy="220" rx="72" ry="10" stroke="#2e6840" stroke-width="1"/>
+            <path d="M48 220 C48 220 56 140 120 140 C184 140 192 220 192 220" stroke="#2e6840" stroke-width="1" fill="none"/>
+            <ellipse cx="120" cy="140" rx="72" ry="10" stroke="#2e6840" stroke-width="1"/>
+            <circle cx="120" cy="122" r="26" stroke="#2e6840" stroke-width="1" fill="none"/>
+            <circle cx="120" cy="122" r="14" stroke="#2e6840" stroke-width=".75" fill="none"/>
+            <circle cx="120" cy="122" r="5" fill="#2e6840"/>
+          </svg>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-n">30+</span>
+          <p class="about-badge-l">Jahre Erfahrung<br>in der Gruppe</p>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow" style="justify-content:flex-start">Wer wir sind</p>
+        <h2 class="sec-title" style="text-align:left">Willkommen bei<br>Dinova-Saina Group</h2>
+        <p class="about-body">Dinova-Saina ist Ihr starker Handelspartner für verschiedene Produktgruppen der Tisch- und Wohnkultur. Mit einem breiten Sortiment verbinden wir klassischen europäischen Stil mit dekorativer Ornamentik orientalischer Tradition.</p>
+        <p class="about-body">Das 2015 in Düsseldorf gegründete Unternehmen ist eigenständiger Vertriebspartner einer Gruppe, die seit über drei Jahrzehnten erfolgreich international tätig ist.</p>
+        <div class="chk-list">
+          <div class="chk-item"><div class="chk-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2e6840" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><p class="chk-txt">Höchste Handwerksqualität nach internationalen Standards</p></div>
+          <div class="chk-item"><div class="chk-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2e6840" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><p class="chk-txt">Vertrieb in europäischen, asiatischen und südamerikanischen Ländern</p></div>
+          <div class="chk-item"><div class="chk-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2e6840" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><p class="chk-txt">Attraktive Sonderposten und B2B-Konditionen auf Anfrage</p></div>
+        </div>
+        <a href="#kontakt" class="btn btn-g">Kontakt aufnehmen →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec">
+  <div class="sec-in">
+    <div class="sec-hd">
+      <p class="eyebrow">Kundenstimmen</p>
+      <h2 class="sec-title">Was unsere Partner sagen</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi"><p class="testi-stars">★★★★★</p><p class="testi-txt">„Die Bone China Qualität übertrifft jede Erwartung. Unsere Gäste fragen regelmäßig nach dem Hersteller."</p><div class="testi-author"><div class="testi-av">M</div><div><p class="testi-name">Michael Hartmann</p><p class="testi-role">Restaurant Zur goldenen Gabel, München</p></div></div></div>
+      <div class="testi"><p class="testi-stars">★★★★★</p><p class="testi-txt">„Schnelle Lieferung, faire B2B-Konditionen und ein Sortiment mit echter Tiefe. Verlässlicher Partner."</p><div class="testi-author"><div class="testi-av">S</div><div><p class="testi-name">Sandra Meier</p><p class="testi-role">Einkauf, Boutique Hotel Collection</p></div></div></div>
+      <div class="testi"><p class="testi-stars">★★★★★</p><p class="testi-txt">„Das Opalglas-Sortiment ist perfekt für unsere Betriebskantine – robust, hygienisch und trotzdem schön."</p><div class="testi-author"><div class="testi-av">K</div><div><p class="testi-name">Klaus Weber</p><p class="testi-role">Facility Manager, Unternehmensgruppe Nord</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="kontakt" style="background:var(--g-soft)">
+  <div class="sec-in">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow" style="justify-content:flex-start">Kontakt aufnehmen</p>
+        <h2 class="contact-title">Schreiben<br>Sie uns</h2>
+        <p class="contact-txt">Wir antworten innerhalb von 24 Stunden – ob B2B-Bestellung, Sortimentsfrage oder Partnerschaftsanfrage.</p>
+        <div class="contact-dtl-list">
+          <div class="contact-dtl"><div class="cdtl-ico">📍</div><div><p class="cdtl-lbl">Adresse</p><p class="cdtl-val">Homberger Str. 5, 40474 Düsseldorf</p></div></div>
+          <div class="contact-dtl"><div class="cdtl-ico">📞</div><div><p class="cdtl-lbl">Telefon</p><p class="cdtl-val">+(49) 211 23 97 12 60</p></div></div>
+          <div class="contact-dtl"><div class="cdtl-ico">✉️</div><div><p class="cdtl-lbl">E-Mail</p><p class="cdtl-val">info@dinova-saina.de</p></div></div>
+        </div>
+      </div>
+      <form class="cform" onsubmit="submitForm(event)">
+        <div class="frow">
+          <div class="fg"><label>Vorname *</label><input type="text" placeholder="Max" required></div>
+          <div class="fg"><label>Nachname *</label><input type="text" placeholder="Mustermann" required></div>
+        </div>
+        <div class="frow">
+          <div class="fg"><label>E-Mail *</label><input type="email" placeholder="max@firma.de" required></div>
+          <div class="fg"><label>Telefon</label><input type="tel" placeholder="+49 211 ..."></div>
+        </div>
+        <div class="fg" style="margin-bottom:1rem"><label>Anfrageart</label><select><option>Produktanfrage</option><option>B2B-Partnerschaft</option><option>Bestellung</option><option>Sonstiges</option></select></div>
+        <div class="fg" style="margin-bottom:1.5rem"><label>Nachricht *</label><textarea placeholder="Beschreiben Sie Ihre Anfrage…" required></textarea></div>
+        <button type="submit" class="btn btn-g" style="width:100%;justify-content:center;font-size:14px">Nachricht absenden →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">
+        <img
+          src="logo.png"
+          alt="Dinova-Saina Group"
+          onerror="this.outerHTML='<p class=\'footer-logo-txt\'>Dinova-Saina</p>'"
+        >
+      </div>
+      <p class="footer-desc">Ihr Handelspartner für exklusive Tisch- und Wohnkultur. Bone China, Porzellan und Opalglas – in höchster Qualität seit 2015.</p>
+    </div>
+    <div>
+      <p class="footer-col-t">Sortiment</p>
+      <ul class="footer-links">
+        <li><a href="#sortiment">Alle Produkte</a></li>
+        <li><a href="#" onclick="filterProducts('bone-china',null,true);return false">Bone China</a></li>
+        <li><a href="#" onclick="filterProducts('porzellan',null,true);return false">Porzellan</a></li>
+        <li><a href="#" onclick="filterProducts('opalglas',null,true);return false">Opalglas</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-t">Unternehmen</p>
+      <ul class="footer-links">
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#">Karriere</a></li>
+        <li><a href="#">Impressionen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-t">Service</p>
+      <ul class="footer-links">
+        <li><a href="tel:+4921123971260">+(49) 211 23 97 12 60</a></li>
+        <li><a href="mailto:info@dinova-saina.de">info@dinova-saina.de</a></li>
+        <li><a href="#">Versandinformationen</a></li>
+        <li><a href="#">B2B-Anfrage</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <p class="footer-copy">© 2025 Dinova-Saina-Group GmbH · Alle Rechte vorbehalten</p>
+    <div class="footer-leg"><a href="#">Impressum</a><a href="#">Datenschutz</a><a href="#">AGB</a></div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="cart-ov" id="cart-ov" onclick="toggleCart()"></div>
+<div class="cart-dr" id="cart-dr">
+  <div class="cart-hd"><span class="cart-ttl">Warenkorb</span><button class="cart-cls" onclick="toggleCart()">✕</button></div>
+  <div class="cart-bdy" id="cart-bdy"></div>
+  <div class="cart-ft" id="cart-ft" style="display:none">
+    <div class="cart-tot-row"><span class="cart-tot-lbl">Gesamt</span><span class="cart-tot-val" id="cart-tot">0,00 €</span></div>
+    <button class="btn btn-g" style="width:100%;justify-content:center" onclick="checkout()">Zur Kasse →</button>
+    <p class="cart-note">Versandkosten werden im Checkout berechnet</p>
+  </div>
+</div>
+
+<!-- SEARCH -->
+<div class="srch-ov" id="srch-ov">
+  <button class="srch-cls" onclick="toggleSearch()">✕</button>
+  <div class="srch-box">
+    <span class="srch-lbl">Produkte suchen</span>
+    <input class="srch-inp" id="srch-inp" type="text" placeholder="z.B. Bone China Service…" onkeydown="if(event.key==='Escape')toggleSearch()">
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const products=[
+  {id:1,cat:'bone-china',catLabel:'Bone China',name:'Imperiale Service',desc:'12-tlg. Kaffeeservice, Goldrand, handgemalt',price:289,badge:'exclusive'},
+  {id:2,cat:'bone-china',catLabel:'Bone China',name:'Orient Teller-Set',desc:'6er Speiseteller, Ø 27 cm, durchscheinend',price:159,badge:'new'},
+  {id:3,cat:'bone-china',catLabel:'Bone China',name:'Serenade Teetasse',desc:'Tasse mit Untertasse, florales Dekor',price:48,badge:null},
+  {id:4,cat:'bone-china',catLabel:'Bone China',name:'Classique Suppenteller',desc:'4er Set, 23 cm, Hochweiß-Porzellan',price:94,badge:'sale',oldPrice:119},
+  {id:5,cat:'porzellan',catLabel:'Porzellan',name:'Venezia Speiseservice',desc:'18-tlg. Service für 6 Personen',price:224,badge:'new'},
+  {id:6,cat:'porzellan',catLabel:'Porzellan',name:'Nordic Schüssel-Set',desc:'3er Set Salatschüsseln, matt weiß',price:67,badge:null},
+  {id:7,cat:'porzellan',catLabel:'Porzellan',name:'Mediterran Becher',desc:'6er Set, 350 ml, regional inspiriert',price:52,badge:null},
+  {id:8,cat:'porzellan',catLabel:'Porzellan',name:'Palazzo Frühstücksset',desc:'2-teilig: Teller + Müslischale',price:38,badge:'sale',oldPrice:49},
+  {id:9,cat:'opalglas',catLabel:'Opalglas',name:'Gastro Line Teller',desc:'6er Set, Ø 25 cm, stoßfest',price:78,badge:'new'},
+  {id:10,cat:'opalglas',catLabel:'Opalglas',name:'Optico Schale',desc:'4er Set, 18 cm, hygienische Oberfläche',price:44,badge:null},
+  {id:11,cat:'opalglas',catLabel:'Opalglas',name:'Pure Kaffeebecher',desc:'6er Set, 300 ml, für Kantine & Privat',price:56,badge:'exclusive'},
+  {id:12,cat:'opalglas',catLabel:'Opalglas',name:'Essential Tiefkühlschale',desc:'8er Set, mikrowellengeeignet',price:62,badge:null},
+];
+
+const SVG={
+  'bone-china':`<svg viewBox="0 0 80 90" width="56" fill="none"><ellipse cx="40" cy="76" rx="28" ry="5" stroke="#2e6840" stroke-width="1.2" opacity=".5"/><path d="M12 76 C12 76 17 48 40 48 C63 48 68 76 68 76" stroke="#2e6840" stroke-width="1.2" fill="none" opacity=".5"/><ellipse cx="40" cy="48" rx="28" ry="5" stroke="#2e6840" stroke-width="1.2" opacity=".5"/><circle cx="40" cy="38" r="12" stroke="#2e6840" stroke-width="1.2" fill="none" opacity=".4"/><circle cx="40" cy="38" r="5" fill="#2e6840" opacity=".2"/></svg>`,
+  'porzellan':`<svg viewBox="0 0 80 90" width="56" fill="none"><rect x="18" y="14" width="44" height="58" rx="5" stroke="#2e6840" stroke-width="1.2" fill="none" opacity=".5"/><path d="M62 36 C76 36 80 26 74 16" stroke="#2e6840" stroke-width="1.2" fill="none" opacity=".4"/><line x1="26" y1="28" x2="54" y2="28" stroke="#2e6840" stroke-width="1" opacity=".3"/><line x1="26" y1="40" x2="54" y2="40" stroke="#2e6840" stroke-width="1" opacity=".3"/><line x1="26" y1="52" x2="46" y2="52" stroke="#2e6840" stroke-width="1" opacity=".3"/></svg>`,
+  'opalglas':`<svg viewBox="0 0 80 90" width="56" fill="none"><path d="M22 14 L18 74 Q18 80 26 80 L54 80 Q62 80 62 74 L58 14 Z" stroke="#2e6840" stroke-width="1.2" fill="none" opacity=".5"/><line x1="22" y1="14" x2="58" y2="14" stroke="#2e6840" stroke-width="1.5" opacity=".5"/><path d="M26 36 Q40 42 54 36" stroke="#2e6840" stroke-width=".8" opacity=".3" fill="none"/><path d="M23 56 Q40 63 57 56" stroke="#2e6840" stroke-width=".8" opacity=".25" fill="none"/></svg>`,
+};
+
+let cart=[], activeFilter='alle';
+
+function pcHtml(p){
+  const b=p.badge?`<span class="badge b-${p.badge}">${p.badge==='new'?'Neu':p.badge==='sale'?'Sale':'Exklusiv'}</span>`:'';
+  const o=p.oldPrice?`<span class="pc-old">${p.oldPrice.toFixed(2).replace('.',',')} €</span>`:'';
+  return`<div class="pc"><div class="pc-img"><div class="pc-bg">${SVG[p.cat]}</div>${b}<div class="pc-ov"><button class="pc-qadd" onclick="addToCart(${p.id},event)">In den Warenkorb</button></div></div><div class="pc-body"><p class="pc-cat">${p.catLabel}</p><h3 class="pc-name">${p.name}</h3><p class="pc-desc">${p.desc}</p><div class="pc-foot"><div>${o}<span class="pc-price">${p.price.toFixed(2).replace('.',',')} €</span></div><button class="pc-add" onclick="addToCart(${p.id},event)">+</button></div></div></div>`;
+}
+
+function renderProds(list){document.getElementById('pgrid').innerHTML=list.map(pcHtml).join('')}
+
+function filterProducts(f,btn,scroll){
+  activeFilter=f;
+  renderProds(f==='alle'?products:products.filter(p=>p.cat===f));
+  document.querySelectorAll('.pill').forEach(p=>p.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  else{const m={alle:0,'bone-china':1,porzellan:2,opalglas:3};const pills=document.querySelectorAll('.pill');if(pills[m[f]])pills[m[f]].classList.add('active')}
+  if(scroll)document.getElementById('sortiment').scrollIntoView({behavior:'smooth'});
+}
+
+function sortProds(v){
+  const list=activeFilter==='alle'?[...products]:products.filter(p=>p.cat===activeFilter);
+  if(v==='price-asc')list.sort((a,b)=>a.price-b.price);
+  if(v==='price-desc')list.sort((a,b)=>b.price-a.price);
+  if(v==='name')list.sort((a,b)=>a.name.localeCompare(b.name));
+  renderProds(list);
+}
+
+function addToCart(id,e){
+  if(e)e.stopPropagation();
+  const p=products.find(x=>x.id===id);if(!p)return;
+  const ex=cart.find(x=>x.id===id);
+  if(ex)ex.qty++;else cart.push({...p,qty:1});
+  document.getElementById('cart-count').textContent=cart.reduce((s,x)=>s+x.qty,0);
+  showToast(`„${p.name}" wurde hinzugefügt ✓`);
+}
+
+function removeFromCart(id){cart=cart.filter(x=>x.id!==id);renderCart()}
+function changeQty(id,d){const i=cart.find(x=>x.id===id);if(!i)return;i.qty+=d;if(i.qty<=0)removeFromCart(id);else renderCart()}
+
+function renderCart(){
+  const b=document.getElementById('cart-bdy'),f=document.getElementById('cart-ft');
+  document.getElementById('cart-count').textContent=cart.reduce((s,x)=>s+x.qty,0);
+  if(!cart.length){b.innerHTML='<div class="cart-empty"><div class="cart-empty-ico">🛒</div><p>Ihr Warenkorb ist leer.</p></div>';f.style.display='none';return}
+  f.style.display='block';
+  b.innerHTML=cart.map(i=>`<div class="cart-item"><div class="ci-img">${SVG[i.cat]}</div><div style="flex:1"><p class="ci-cat">${i.catLabel}</p><p class="ci-name">${i.name}</p><div class="ci-ctrls"><button class="qty-btn" onclick="changeQty(${i.id},-1)">−</button><span class="qty-v">${i.qty}</span><button class="qty-btn" onclick="changeQty(${i.id},1)">+</button></div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px"><span class="ci-price">${(i.price*i.qty).toFixed(2).replace('.',',')} €</span><button class="ci-rm" onclick="removeFromCart(${i.id})">✕</button></div></div>`).join('');
+  document.getElementById('cart-tot').textContent=cart.reduce((s,x)=>s+x.price*x.qty,0).toFixed(2).replace('.',',')+' €';
+}
+
+function toggleCart(){document.getElementById('cart-dr').classList.toggle('open');document.getElementById('cart-ov').classList.toggle('open');renderCart()}
+function checkout(){showToast('Kasse-Funktion – bitte im Backend integrieren')}
+function toggleSearch(){const e=document.getElementById('srch-ov');e.classList.toggle('open');if(e.classList.contains('open'))setTimeout(()=>document.getElementById('srch-inp').focus(),80)}
+function toggleMob(){document.getElementById('mob-nav').classList.toggle('open')}
+function showToast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),3000)}
+function submitForm(e){e.preventDefault();showToast('Nachricht gesendet – wir melden uns bald! ✓');e.target.reset()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('srch-ov').classList.remove('open');document.getElementById('cart-dr').classList.remove('open');document.getElementById('cart-ov').classList.remove('open');document.getElementById('mob-nav').classList.remove('open')}});
+
+filterProducts('alle');
+</script>
+</body>
+</html>
